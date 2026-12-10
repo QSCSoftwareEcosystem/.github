@@ -50,6 +50,7 @@
 | --- | --- |
 | [qasmtrans](https://github.com/QSCSoftwareEcosystem/qasmtrans) | C++ transpiler that maps OpenQASM circuits to target gate sets and device topologies. |
 | [STABSim](https://github.com/QSCSoftwareEcosystem/STABSim) | GPU- and MPI-enabled stabilizer simulation for quantum error correction and noisy circuits. |
+| [Clifft](https://github.com/QSCSoftwareEcosystem/clifft) | Exact simulator for near-Clifford quantum circuits with feed-forward, Pauli and leak-loss noise. |
 | [FTCircuitBench](https://github.com/QSCSoftwareEcosystem/FTCircuitBench) | Benchmark suite for fault-tolerant circuit compilation, Clifford+T synthesis, and Pauli-based computation. |
 | [FTPrimitiveBench](https://github.com/QSCSoftwareEcosystem/FTPrimitiveBench) | Constructs and benchmarks fault-tolerant primitives under hardware-motivated noise models. |
 
